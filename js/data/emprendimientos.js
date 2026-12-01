@@ -52,7 +52,7 @@ export const emprendimientos = [
     categoria: "Textil",
     descripcionCorta: "Indumentaria, accesorios y artículos textiles para bebés y niños.",
     descripcionLarga: "Propuestas textiles infantiles que incluyen prendas, accesorios y artículos para acompañar a bebés y niños, con estampas y detalles delicados.",
-    emprendedor: "",
+    emprendedor: "Pamela De La Torre",
     fotoPrincipal: "assets/images/emprendimientos/arcoiris-deco-kids/principal.jpg",
     galeria: [],
     redes: {
@@ -141,7 +141,7 @@ export const emprendimientos = [
     categoria: "Diseño",
     descripcionCorta: "Regalos personalizados y detalles decorativos hechos para cada ocasión.",
     descripcionLarga: "MARR-KTENDENCIA crea regalos personalizados y objetos decorativos con diseños coloridos para cumpleaños, fiestas y momentos especiales. Cada pieza se prepara con dedicación para convertir una idea en un recuerdo único.",
-    emprendedor: "",
+    emprendedor: "Romina",
     fotoPrincipal: "assets/images/emprendimientos/marr-ktendencia/marr-ktendencia.jpg",
     galeria: [],
     redes: {
@@ -173,7 +173,7 @@ export const emprendimientos = [
     categoria: "Belleza",
     descripcionCorta: "Manicuría y diseños de nail art personalizados.",
     descripcionLarga: "NAILS STYLES ofrece manicuría y diseños de nail art personalizados, desde estilos delicados para todos los días hasta propuestas con brillo y detalles para ocasiones especiales.",
-    emprendedor: "",
+    emprendedor: "Malena Maldonado",
     fotoPrincipal: "assets/images/emprendimientos/nails-styles/nails-styles.jpg",
     galeria: [],
     redes: {
@@ -227,7 +227,7 @@ export const emprendimientos = [
     categoria: "Diseño",
     descripcionCorta: "Objetos de diseño y piezas creativas para regalar, decorar y personalizar tus espacios.",
     descripcionLarga: "Daruma es un proyecto de diseño que crea piezas originales con una mirada creativa y atención en los detalles. Cada propuesta busca sumar identidad y color a los espacios cotidianos, además de ofrecer opciones especiales para regalar.",
-    emprendedor: "",
+    emprendedor: "Laura Zambrino",
     fotoPrincipal: "assets/images/emprendimientos/daruma/DARUMA.jpeg",
     galeria: [],
     redes: {
@@ -243,7 +243,7 @@ export const emprendimientos = [
     categoria: "Textil",
     descripcionCorta: "Ropa para mujeres y niños, combinando tendencias y comodidad.",
     descripcionLarga: "Desde cero ofrece prendas para mujeres y niños, con diseños pensados para acompañar distintas ocasiones y estilos. La propuesta combina tendencias actuales con comodidad para el uso diario.",
-    emprendedor: "",
+    emprendedor: "Veronica Segovia",
     fotoPrincipal: "assets/images/emprendimientos/desde-cero/DESDE-CERO.jpg",
     galeria: [],
     redes: {
@@ -259,7 +259,7 @@ export const emprendimientos = [
     categoria: "Mantenimiento",
     descripcionCorta: "Equipos, accesorios y soluciones para instalación y mantenimiento de piscinas.",
     descripcionLarga: "Design Pool Pro reúne equipos y accesorios para proyectos de piscinas y brinda soluciones para su instalación y mantenimiento. Su propuesta busca acompañar cada etapa, desde la puesta en marcha hasta el cuidado periódico.",
-    emprendedor: "",
+    emprendedor: "Rosario Laso",
     fotoPrincipal: "assets/images/emprendimientos/design-pool-pro/DESIGN-POOL-PRO.jpg",
     galeria: [],
     redes: {
@@ -275,7 +275,7 @@ export const emprendimientos = [
     categoria: "Gastronomía",
     descripcionCorta: "Donitas artesanales decoradas con chocolate, glasé y granas de colores.",
     descripcionLarga: "Donitas elaboradas artesanalmente y decoradas con chocolate, glasé y granas de colores. Una opción dulce para disfrutar y compartir.",
-    emprendedor: "",
+    emprendedor: "Ruddy Rojas Altamirano",
     fotoPrincipal: "assets/images/emprendimientos/petu-donitas/principal.jpg",
     galeria: [],
     redes: {
@@ -291,7 +291,7 @@ export const emprendimientos = [
     categoria: "Accesorios",
     descripcionCorta: "Pulseras artesanales con hilos de colores, cuentas y dijes.",
     descripcionLarga: "Pulseras confeccionadas a mano con hilos de colores, cuentas y dijes. Diseños artesanales para llevar o regalar.",
-    emprendedor: "",
+    emprendedor: "Felicitas Servin",
     fotoPrincipal: "assets/images/emprendimientos/pulseras-jazmin/principal.jpeg",
     galeria: [],
     redes: {
@@ -307,7 +307,7 @@ export const emprendimientos = [
     categoria: "Gastronomía",
     descripcionCorta: "Productos horneados artesanales, preparados para disfrutar y compartir.",
     descripcionLarga: "Preparaciones horneadas artesanales, elaboradas para disfrutar en casa o compartir. En la imagen se presentan panes de miga aireada y dorada.",
-    emprendedor: "",
+    emprendedor: "Carolina Maldonado",
     fotoPrincipal: "assets/images/emprendimientos/sabores-al-horno/principal.jpg",
     galeria: [],
     redes: {
@@ -339,12 +339,108 @@ export const emprendimientos = [
     categoria: "Diseño",
     descripcionCorta: "Souvenirs, cuadros y regalos personalizados para eventos y fechas especiales.",
     descripcionLarga: "Souvenirs, cuadros y regalos personalizados para eventos y fechas especiales.",
-    emprendedor: "",
+    emprendedor: "Gimena Visciglio",
     fotoPrincipal: "assets/images/emprendimientos/tinta-paper/principal.jpg",
     galeria: [],
     redes: {
       whatsapp: "",
       instagram: "arcoiris.decokids",
+      email: ""
+    },
+    destacado: false
+  },
+  {
+    id: "floreria-margatira-ok",
+    nombre: "floreria margarita",
+    categoria: "Floristería",
+    descripcionCorta: "Venta de flores, plantas, macetas, floreros, arreglos para eventos y jardineria.",
+    descripcionLarga: "Venta de flores, plantas, macetas, floreros, arreglos para eventos y jardineria.",
+    emprendedor: "Cecilia Vega",
+    fotoPrincipal: "assets/images/emprendimientos/floreria-margatira-ok/principal.jpg",
+    galeria: [],
+    redes: {
+      whatsapp: "",
+      instagram: "",
+      email: ""
+    },
+    destacado: false
+  },
+  {
+    id: "loreley-vintage",
+    nombre: "loreley vintage",
+    categoria: "Artesania",
+    descripcionCorta: "Tocados artesanales y personalizados para eventos y ocaciones especiales.",
+    descripcionLarga: "Tocados artesanales y personalizados para eventos y ocaciones especiales.",
+    emprendedor: "Lorena Faraone",
+    fotoPrincipal: "",
+    galeria: [],
+    redes: {
+      whatsapp: "",
+      instagram: "",
+      email: ""
+    },
+    destacado: false
+  },
+  {
+    id: "look.deportes",
+    nombre: "look deportes",
+    categoria: "textil",
+    descripcionCorta: "indumentaria deportiva para mujeres y hombres.",
+    descripcionLarga: "indumentaria deportiva para mujeres y hombres.",
+    emprendedor: "Gabriela Bianco",
+    fotoPrincipal: "",
+    galeria: [],
+    redes: {
+      whatsapp: "",
+      instagram: "",
+      email: ""
+    },
+    destacado: false
+  },
+  {
+    id: "alquimia-custom",
+    nombre: "Alquimia Custom",
+    categoria: "Diseño",
+    descripcionCorta: "Etiquetas, Sellos, Exhibidores, Placas QR y Productos personalizados",
+    descripcionLarga: "Etiquetas, Sellos, Exhibidores, Placas QR y Productos personalizados",
+    emprendedor: "Andrea Caserez",
+    fotoPrincipal: "",
+    galeria: [],
+    redes: {
+      whatsapp: "",
+      instagram: "alquimia.custom",
+      email: ""
+    },
+    destacado: false
+  },
+  {
+    id: "noviximo",
+    nombre: "Noviximo",
+    categoria: "Textil",
+    descripcionCorta: "Estampados personalizados con diseño de Malvinas, Ferrocarriles y Automovilismo",
+    descripcionLarga: "Estampados personalizados con diseño de Malvinas, Ferrocarriles y Automovilismo",
+    emprendedor: "Roxana Reyna",
+    fotoPrincipal: "",
+    galeria: [],
+    redes: {
+      whatsapp: "",
+      instagram: "noviximo",
+      email: ""
+    },
+    destacado: false
+  },
+  {
+    id: "chimmue",
+    nombre: "Chimmue",
+    categoria: "Artesanía",
+    descripcionCorta: "Muñecos coleccionables y llaveros tejidos a mano a crochet, ¡listos para regalar!",
+    descripcionLarga: "Muñecos coleccionables y llaveros tejidos a mano a crochet, ¡listos para regalar!",
+    emprendedor: "Mia Belén Trezza",
+    fotoPrincipal: "",
+    galeria: [],
+    redes: {
+      whatsapp: "",
+      instagram: "",
       email: ""
     },
     destacado: false

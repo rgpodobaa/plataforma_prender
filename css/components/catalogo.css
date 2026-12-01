@@ -80,6 +80,14 @@
   border-color: var(--color-primary);
 }
 
+@media (min-width: 1024px) {
+  .catalogo__filters {
+    display: grid;
+    grid-template-columns: repeat(6, max-content);
+    justify-content: center;
+  }
+}
+
 /* Grilla de Emprendimientos */
 .catalogo__grid {
   display: grid;
@@ -100,6 +108,7 @@
 }
 
 .catalogo__card:hover {
+  background-color: var(--color-hero-bg);
   transform: translateY(-5px);
   box-shadow: var(--shadow-md);
   border-color: rgba(230, 92, 0, 0.4);

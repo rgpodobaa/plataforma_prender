@@ -58,6 +58,14 @@
   color: var(--color-hero-orange);
 }
 
+.header__logo-text .brand-accent::before {
+  top: calc(0.05em - 2px);
+  right: calc(0.03em + 1px);
+  left: calc(0.03em + 1px);
+  height: 2px;
+  transform: translate(1px, 5.5px);
+}
+
 .nav {
   display: flex;
   min-width: 0;

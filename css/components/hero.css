@@ -64,6 +64,22 @@
   color: var(--color-hero-orange);
 }
 
+.brand-accent {
+  position: relative;
+  display: inline-block;
+}
+
+.brand-accent::before {
+  position: absolute;
+  top: calc(0.05em - 4px);
+  right: 0.03em;
+  left: 0.03em;
+  height: 4px;
+  background-color: currentColor;
+  content: '';
+  transform: translate(7px, -1px);
+}
+
 .hero__title-spark {
   position: absolute;
   top: 2px;
@@ -286,14 +302,7 @@
   }
 
   .hero__visual {
-    width: min(100%, 500px);
-    margin-top: 8px;
-    margin-left: 0;
-    justify-self: center;
-  }
-
-  .scene-art {
-    clip-path: url("#scene-clip-mobile");
+    display: none;
   }
 
 }

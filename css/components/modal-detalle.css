@@ -232,8 +232,18 @@
     grid-template-columns: 1fr;
   }
 
+  .modal__gallery,
+  .modal__info {
+    min-width: 0;
+  }
+
   .modal__gallery {
     padding: var(--spacing-md);
+  }
+
+  .modal__thumbs {
+    flex-wrap: wrap;
+    overflow-x: visible;
   }
 
   .modal__info {
