@@ -7,6 +7,13 @@
   top: 0;
   z-index: 100;
   background-color: var(--color-hero-bg);
+  transition: background-color 180ms ease, backdrop-filter 180ms ease;
+}
+
+.header--scrolled {
+  background-color: rgb(255 239 225 / 72%);
+  -webkit-backdrop-filter: blur(12px);
+  backdrop-filter: blur(12px);
 }
 
 .header__container {
@@ -34,7 +41,7 @@
   height: 39px;
   place-items: center;
   border-radius: 14px;
-  background-color: var(--color-hero-orange);
+  background-color: var(--color-hero-primary);
 }
 
 .header__brand-mark svg {
@@ -55,7 +62,7 @@
 }
 
 .header__logo-text span {
-  color: var(--color-hero-orange);
+  color: var(--color-hero-primary);
 }
 
 .header__logo-text .brand-accent::before {
@@ -92,7 +99,7 @@
   display: inline-flex;
   min-height: 44px;
   align-items: center;
-  color: var(--color-hero-ink);
+  color: var(--color-primary);
   font-size: 13px;
   font-weight: 600;
   white-space: nowrap;
@@ -101,7 +108,7 @@
 
 .nav__link:hover,
 .nav__link--active {
-  color: var(--color-hero-orange-dark);
+  color: var(--color-secondary-hover);
 }
 
 .header__toggle {
@@ -120,7 +127,7 @@
 }
 
 .header__toggle:focus-visible {
-  outline: 3px solid rgb(233 107 58 / 65%);
+  outline: 3px solid rgb(115 76 124 / 65%);
   outline-offset: 3px;
 }
 

@@ -7,27 +7,30 @@
 
 :root {
   /* --- PALETA CROMÁTICA PRINCIPAL --- */
-  --color-primary: #e65c00;          /* Naranja enérgico PRENDER */
-  --color-primary-hover: #cf5300;
-  --color-primary-light: #fff2e8;
-  --color-secondary: #1a365d;        /* Azul institucional CFP408 */
-  --color-secondary-hover: #132742;
-  --color-accent: #f59e0b;           /* Amarillo / Ámbar de acento */
+  --color-primary: #734c7c;
+  --color-primary-hover: #66426a;
+  --color-primary-light: #f2eaf3;
+  --color-secondary: #66426a;
+  --color-secondary-hover: #523354;
+  --color-accent: #fdb44c;
+  --color-lavender: #ead7e8;
+  --color-surface-highlight: #ffefe1;
 
   /* --- COLORES NEUTROS Y FONDOS --- */
-  --color-bg: #f8fafc;               /* Fondo general claro */
-  --color-surface: #ffffff;          /* Fondo de tarjetas y secciones */
-  --color-surface-alt: #edf2f7;      /* Fondo alternativo suave */
-  --color-text-main: #1e293b;        /* Texto principal */
-  --color-text-muted: #64748b;       /* Texto secundario / subtítulos */
-  --color-border: #e2e8f0;          /* Líneas divisorias y bordes */
-  --color-hero-bg: #fff8f0;
-  --color-hero-paper: #fffdf9;
-  --color-hero-ink: #183c38;
-  --color-hero-muted: #68746d;
-  --color-hero-orange: #e96b3a;
-  --color-hero-orange-dark: #cb542d;
-  --color-hero-line: #eee5da;
+  --color-bg: #fffaf5;
+  --color-surface: #fffefd;
+  --color-surface-alt: #fee1c7;
+  --color-text-main: #3d3040;
+  --color-text-muted: #736878;
+  --color-border: #e9dcea;
+  --color-hero-bg: #fee1c7;
+  --color-hero-paper: #fffaf5;
+  --color-hero-ink: #66426a;
+  --color-hero-muted: #66586a;
+  --color-hero-primary: #734c7c;
+  --color-hero-primary-dark: #66426a;
+  --color-hero-highlight: #916392;
+  --color-hero-line: #ead5c5;
 
   /* --- ESTADOS Y FEEDBACK --- */
   --color-success: #10b981;
@@ -75,7 +78,7 @@
   --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
   --shadow-md: 0 4px 10px rgba(0, 0, 0, 0.06);
   --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.1);
-  --shadow-hover: 0 12px 30px rgba(230, 92, 0, 0.18);
+  --shadow-hover: 0 12px 30px rgb(115 76 124 / 18%);
 
   /* --- TRANSICIONES --- */
   --transition-fast: 0.15s ease-in-out;

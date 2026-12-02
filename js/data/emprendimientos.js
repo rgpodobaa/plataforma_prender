@@ -81,7 +81,7 @@ export const emprendimientos = [
   {
     id: "edu-masajista",
     nombre: "Edu Masajista ok",
-    categoria: "Masajes",
+    categoria: "Servicios",
     descripcionCorta: "Masajes a domicilio a coordinar/Atencion en gabinete.",
     descripcionLarga: "Buscamos aliviar dolores y tensiones, mejorar la circulación, reducir el estrés y favorecer la recuperación física o el bienestar general de la persona, adaptando la sesión a objetivos relajantes, deportivos o terapéuticos.",
     emprendedor: "Eduardo Perez",
@@ -100,7 +100,7 @@ export const emprendimientos = [
   {
     id: "dgdesing",
     nombre: "DGDesing",
-    categoria: "Velas",
+    categoria: "Artesanía",
     descripcionCorta: "Velas artesanales para decorar y aromatizar tus espacios.",
     descripcionLarga: "Elaboración de velas decorativas y aromáticas para crear ambientes cálidos y acompañar momentos especiales.",
     emprendedor: "Daiana Godoy",
@@ -131,6 +131,22 @@ export const emprendimientos = [
     redes: {
       whatsapp: "",
       instagram: "latienditadechechu",
+      email: ""
+    },
+    destacado: false
+  },
+  {
+    id: "chimmue",
+    nombre: "Chimmue",
+    categoria: "Artesanía",
+    descripcionCorta: "Muñecos coleccionables, llaveros y sonajeros tejidos a mano a crochet con mucho amor ¡y listos para regalar!",
+    descripcionLarga: "En Chimmue, cada creación cobra vida a través del tejido a crochet. Desde personajes de peliculas y llaveros compartidos hasta sonajeros para bebés, cada pieza está hecha a mano con mucho amor, dedicación y atención a cada detalle. Sus diseños combinan ternura y creatividad, y vienen acompañados de un packaging especial, listo para regalar y sorprender en cualquier fecha del año.",
+    emprendedor: "Mia Belén Trezza",
+    fotoPrincipal: "",
+    galeria: [],
+    redes: {
+      whatsapp: "1138776903",
+      instagram: "",
       email: ""
     },
     destacado: false
@@ -170,7 +186,7 @@ export const emprendimientos = [
   {
     id: "nails-styles",
     nombre: "NAILS STYLES",
-    categoria: "Belleza",
+    categoria: "Servicios",
     descripcionCorta: "Manicuría y diseños de nail art personalizados.",
     descripcionLarga: "NAILS STYLES ofrece manicuría y diseños de nail art personalizados, desde estilos delicados para todos los días hasta propuestas con brillo y detalles para ocasiones especiales.",
     emprendedor: "Malena Maldonado",
@@ -186,7 +202,7 @@ export const emprendimientos = [
   {
     id: "lq-branding",
     nombre: "LQ BRANDING",
-    categoria: "Diseño Web",
+    categoria: "Servicios",
     descripcionCorta: "Diseño y desarrollo de páginas web para marcas y emprendimientos.",
     descripcionLarga: "LQ BRANDING crea páginas web para presentar marcas, servicios y productos en internet. Cada sitio busca transmitir la identidad del proyecto y ofrecer una experiencia clara, atractiva y fácil de navegar.",
     emprendedor: "Leonel Quiroga",
@@ -256,7 +272,7 @@ export const emprendimientos = [
   {
     id: "design-pool-pro",
     nombre: "Design Pool Pro",
-    categoria: "Mantenimiento",
+    categoria: "Servicios",
     descripcionCorta: "Equipos, accesorios y soluciones para instalación y mantenimiento de piscinas.",
     descripcionLarga: "Design Pool Pro reúne equipos y accesorios para proyectos de piscinas y brinda soluciones para su instalación y mantenimiento. Su propuesta busca acompañar cada etapa, desde la puesta en marcha hasta el cuidado periódico.",
     emprendedor: "Rosario Laso",
@@ -288,7 +304,7 @@ export const emprendimientos = [
   {
     id: "pulseras-jazmin",
     nombre: "PULSERAS JAZMIN",
-    categoria: "Accesorios",
+    categoria: "Artesanía",
     descripcionCorta: "Pulseras artesanales con hilos de colores, cuentas y dijes.",
     descripcionLarga: "Pulseras confeccionadas a mano con hilos de colores, cuentas y dijes. Diseños artesanales para llevar o regalar.",
     emprendedor: "Felicitas Servin",
@@ -352,7 +368,7 @@ export const emprendimientos = [
   {
     id: "floreria-margatira-ok",
     nombre: "floreria margarita",
-    categoria: "Floristería",
+    categoria: "Artesanía",
     descripcionCorta: "Venta de flores, plantas, macetas, floreros, arreglos para eventos y jardineria.",
     descripcionLarga: "Venta de flores, plantas, macetas, floreros, arreglos para eventos y jardineria.",
     emprendedor: "Cecilia Vega",
@@ -368,7 +384,7 @@ export const emprendimientos = [
   {
     id: "loreley-vintage",
     nombre: "loreley vintage",
-    categoria: "Artesania",
+    categoria: "Artesanía",
     descripcionCorta: "Tocados artesanales y personalizados para eventos y ocaciones especiales.",
     descripcionLarga: "Tocados artesanales y personalizados para eventos y ocaciones especiales.",
     emprendedor: "Lorena Faraone",
@@ -384,7 +400,7 @@ export const emprendimientos = [
   {
     id: "look.deportes",
     nombre: "look deportes",
-    categoria: "textil",
+    categoria: "Textil",
     descripcionCorta: "indumentaria deportiva para mujeres y hombres.",
     descripcionLarga: "indumentaria deportiva para mujeres y hombres.",
     emprendedor: "Gabriela Bianco",
@@ -429,20 +445,4 @@ export const emprendimientos = [
     },
     destacado: false
   },
-  {
-    id: "chimmue",
-    nombre: "Chimmue",
-    categoria: "Artesanía",
-    descripcionCorta: "Muñecos coleccionables y llaveros tejidos a mano a crochet, ¡listos para regalar!",
-    descripcionLarga: "Muñecos coleccionables y llaveros tejidos a mano a crochet, ¡listos para regalar!",
-    emprendedor: "Mia Belén Trezza",
-    fotoPrincipal: "",
-    galeria: [],
-    redes: {
-      whatsapp: "",
-      instagram: "",
-      email: ""
-    },
-    destacado: false
-  }
 ];

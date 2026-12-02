@@ -8,6 +8,19 @@ export function initNavigation() {
   const toggleBtn = document.querySelector('.header__toggle');
   const nav = document.querySelector('.nav');
   const navLinks = document.querySelectorAll('.nav__link');
+  const hero = document.querySelector('.hero');
+
+  if (header && hero) {
+    const updateHeaderOnScroll = () => {
+      header.classList.toggle(
+        'header--scrolled',
+        hero.getBoundingClientRect().bottom <= header.offsetHeight
+      );
+    };
+
+    window.addEventListener('scroll', updateHeaderOnScroll, { passive: true });
+    updateHeaderOnScroll();
+  }
 
   const setActiveLink = (sectionId) => {
     navLinks.forEach(link => {

@@ -14,11 +14,12 @@ function getPlaceholderImage(text, category) {
     'Carpintería': '%23854d0e',
     'Textil': '%230284c7',
     'Electricidad': '%23ca8a04',
-    'Belleza': '%23db2777',
     'Informática': '%234f46e5',
     'Herrería': '%23475569',
     'Jardinería': '%2316a34a',
-    'Diseño': '%239333ea'
+    'Diseño': '%239333ea',
+    'Artesanía': '%23523354',
+    'Servicios': '%23734c7c'
   };
   const bg = bgColors[category] || '%23e65c00';
   return `data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400"><rect width="100%" height="100%" fill="${bg}"/><text x="50%" y="45%" font-family="sans-serif" font-size="28" font-weight="bold" fill="%23ffffff" text-anchor="middle" dominant-baseline="middle">${encodeURIComponent(text)}</text><text x="50%" y="60%" font-family="sans-serif" font-size="16" fill="%23f1f5f9" text-anchor="middle" dominant-baseline="middle">PRENDER • CFP408</text></svg>`;

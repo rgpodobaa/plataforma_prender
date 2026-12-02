@@ -1,5 +1,5 @@
 .cfp {
-  background-color: var(--color-hero-bg);
+  background-color: var(--color-bg);
 }
 
 .cfp__section-title {
@@ -34,8 +34,8 @@
 
 .cfp__logo {
   display: block;
-  width: 144px;
-  height: 144px;
+  width: 72px;
+  height: 72px;
   margin: 0 auto var(--spacing-md);
   border-radius: 50%;
 }
