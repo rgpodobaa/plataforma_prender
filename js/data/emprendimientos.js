@@ -16,12 +16,12 @@ export const emprendimientos = [
     descripcionCorta: "Diseños personales y para emprendedores. Personalizamos regalos y los convertimos en recuerdos.",
     descripcionLarga: "Emprendimiento creativo nacido del amor por el diseño y por los detalles que hacen único cada momento. Nos especializamos en Diseño Gráfico, ambientación de eventos, diseño de páginas web y creaciones personalizadas, pensadas para cada persona, cada marca y cada ocasión personal. Para particulares, creamos piezas únicas y con sentido: regalos, recuerdos y decoración que cuentan una historia y se hacen con dedicación desde la idea hasta la entrega. Para emprendedores y comerciantes, vamos mucho más allá de lo gráfico. Brindamos asesorías personalizadas según la necesidad de cada emprendimiento, acompañando su desarrollo, su imagen y su crecimiento, con mentorías, orientación y herramientas prácticas para que cada proyecto avance con claridad y con identidad propia. En Chiripiorca Creaciones creemos que cada emprendimiento tiene algo especial para mostrar, y nuestro trabajo es ayudar a que se vea, se sienta y crezca. Creamos con amor, acompañamos con compromiso y celebramos cada logro junto a nuestros clientes.",
     emprendedor: "Nadia Virginia Robledo",
-    fotoPrincipal: "assets/images/emprendimientos/chiripiorca/foto-1.jpeg",
+    fotoPrincipal: "assets/images/emprendimientos/chiripiorca/IMG 1.jpeg",
     galeria: [
-      "assets/images/emprendimientos/chiripiorca/foto-2.jpeg",
-      "assets/images/emprendimientos/chiripiorca/foto-3.jpeg",
-      "assets/images/emprendimientos/chiripiorca/foto-4.jpeg",
-      "assets/images/emprendimientos/chiripiorca/foto-5.jpeg"
+      "assets/images/emprendimientos/chiripiorca/IMG 2.jpeg",
+      "assets/images/emprendimientos/chiripiorca/IMG 3.jpeg",
+      "assets/images/emprendimientos/chiripiorca/IMG 4.jpeg",
+      "assets/images/emprendimientos/chiripiorca/IMG 5.jpeg"
     ],
     redes: {
       whatsapp: "5491169285133",
