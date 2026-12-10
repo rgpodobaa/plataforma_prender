@@ -142,7 +142,7 @@ export const emprendimientos = [
     descripcionCorta: "Muñecos coleccionables, llaveros y sonajeros tejidos a mano a crochet con mucho amor ¡y listos para regalar!",
     descripcionLarga: "En Chimmue, cada creación cobra vida a través del tejido a crochet. Desde personajes de películas y llaveros compartidos hasta sonajeros para bebés, cada pieza la creo a mano con mucho amor y atención al detalle. En todos mis diseños busco ternura y creatividad, y vienen acompañados de un packaging especial ¡listo para regalar en cualquier fecha del año!",
     emprendedor: "Mía Belén Trezza",
-    fotoPrincipal: "assets/images/emprendimientos/chimmue-principal_hdr.webp",
+    fotoPrincipal: "assets/images/emprendimientos/chimmue/chimmue-principal_hdr.webp",
     galeria: [],
     redes: {
       whatsapp: "5491138776903",
