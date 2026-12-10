@@ -107,6 +107,11 @@
   transition: opacity var(--transition-fast);
 }
 
+#modal-detalle[data-item-id="kevin-envoltorios-stickers"] .modal__main-image,
+#modal-detalle[data-item-id="kevin-envoltorios-stickers"] .modal__thumb {
+  object-fit: contain;
+}
+
 .modal__thumbs {
   display: flex;
   flex-wrap: nowrap;

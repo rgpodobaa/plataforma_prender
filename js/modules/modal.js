@@ -33,6 +33,7 @@ export function openModal(item) {
   const modal = document.getElementById('modal-detalle');
   if (!modal) return;
 
+  modal.dataset.itemId = item.id;
   lastFocusedElement = document.activeElement;
 
   // Referencias a elementos dentro del modal
