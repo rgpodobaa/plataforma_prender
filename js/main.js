@@ -1,5 +1,5 @@
 /**
- * MAIN ENTRYPOINT - PLATAFORMA PRENDER (CFP408)
+ * MAIN ENTRYPOINT - PLATAFORMA PRENDÉ (CFP408)
  * Inicializa todos los módulos una vez cargado el DOM.
  */
 
@@ -23,5 +23,5 @@ document.addEventListener('DOMContentLoaded', () => {
     currentYearSpan.textContent = new Date().getFullYear();
   }
 
-  console.log('🚀 Plataforma PRENDER (CFP408) inicializada correctamente.');
+  console.log('🚀 Plataforma PRENDÉ (CFP408) inicializada correctamente.');
 });

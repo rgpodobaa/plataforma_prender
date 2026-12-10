@@ -47,6 +47,14 @@ ul, ol {
 button, input, select, textarea {
   font: inherit;
   border: none;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+:focus:not(:focus-visible) {
   outline: none;
 }
 

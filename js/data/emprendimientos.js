@@ -1,6 +1,6 @@
 /**
  * ============================================================================
- * BASE DE DATOS LOCAL DE EMPRENDIMIENTOS - PRENDER (CFP408)
+ * BASE DE DATOS LOCAL DE EMPRENDIMIENTOS - PRENDÉ (CFP408)
  * ============================================================================
  * Nota para el equipo:
  * Para agregar o modificar emprendimientos, solo es necesario editar este archivo.
@@ -16,12 +16,12 @@ export const emprendimientos = [
     descripcionCorta: "Diseños personales y para emprendedores. Personalizamos regalos y los convertimos en recuerdos.",
     descripcionLarga: "Emprendimiento creativo nacido del amor por el diseño y por los detalles que hacen único cada momento. Nos especializamos en Diseño Gráfico, ambientación de eventos, diseño de páginas web y creaciones personalizadas, pensadas para cada persona, cada marca y cada ocasión personal. Para particulares, creamos piezas únicas y con sentido: regalos, recuerdos y decoración que cuentan una historia y se hacen con dedicación desde la idea hasta la entrega. Para emprendedores y comerciantes, vamos mucho más allá de lo gráfico. Brindamos asesorías personalizadas según la necesidad de cada emprendimiento, acompañando su desarrollo, su imagen y su crecimiento, con mentorías, orientación y herramientas prácticas para que cada proyecto avance con claridad y con identidad propia. En Chiripiorca Creaciones creemos que cada emprendimiento tiene algo especial para mostrar, y nuestro trabajo es ayudar a que se vea, se sienta y crezca. Creamos con amor, acompañamos con compromiso y celebramos cada logro junto a nuestros clientes.",
     emprendedor: "Nadia Virginia Robledo",
-    fotoPrincipal: "assets/images/emprendimientos/chiripiorca/IMG 1.jpeg",
+    fotoPrincipal: "assets/images/emprendimientos/chiripiorca/img-1.webp",
     galeria: [
-      "assets/images/emprendimientos/chiripiorca/IMG 2.jpeg",
-      "assets/images/emprendimientos/chiripiorca/IMG 3.jpeg",
-      "assets/images/emprendimientos/chiripiorca/IMG 4.jpeg",
-      "assets/images/emprendimientos/chiripiorca/IMG 5.jpeg"
+      "assets/images/emprendimientos/chiripiorca/img-2.webp",
+      "assets/images/emprendimientos/chiripiorca/img-3.webp",
+      "assets/images/emprendimientos/chiripiorca/img-4.webp",
+      "assets/images/emprendimientos/chiripiorca/img-5.webp"
     ],
     redes: {
       whatsapp: "5491169285133",
@@ -37,7 +37,7 @@ export const emprendimientos = [
     descripcionCorta: "Remeras y prendas con estampas ilustradas y diseños originales.",
     descripcionLarga: "Diseño y estampado de prendas textiles con ilustraciones y motivos gráficos, para sumar un estilo propio a cada pieza.",
     emprendedor: "Lara Morales",
-    fotoPrincipal: "assets/images/emprendimientos/aralestampa/principal.jpg",
+    fotoPrincipal: "assets/images/emprendimientos/aralestampa/principal.webp",
     galeria: [],
     redes: {
       whatsapp: "",
@@ -53,7 +53,7 @@ export const emprendimientos = [
     descripcionCorta: "Indumentaria, accesorios y artículos textiles para bebés y niños.",
     descripcionLarga: "Propuestas textiles infantiles que incluyen prendas, accesorios y artículos para acompañar a bebés y niños, con estampas y detalles delicados.",
     emprendedor: "Pamela De La Torre",
-    fotoPrincipal: "assets/images/emprendimientos/arcoiris-deco-kids/principal.jpg",
+    fotoPrincipal: "assets/images/emprendimientos/arcoiris-deco-kids/principal.webp",
     galeria: [],
     redes: {
       whatsapp: "",
@@ -69,7 +69,7 @@ export const emprendimientos = [
     descripcionCorta: "Aromatizadores, velas y objetos decorativos artesanales para el hogar.",
     descripcionLarga: "Productos artesanales para perfumar y decorar espacios, con opciones como aromatizadores, velas y piezas decorativas.",
     emprendedor: "María Laura Donadio",
-    fotoPrincipal: "assets/images/emprendimientos/cositas-bonitas/principal.jpg",
+    fotoPrincipal: "assets/images/emprendimientos/cositas-bonitas/principal.webp",
     galeria: [],
     redes: {
       whatsapp: "",
@@ -82,13 +82,13 @@ export const emprendimientos = [
     id: "edu-masajista",
     nombre: "Edu Masajista ok",
     categoria: "Servicios",
-    descripcionCorta: "Masajes a domicilio a coordinar/Atencion en gabinete.",
+    descripcionCorta: "Masajes a domicilio a coordinar/Atención en gabinete.",
     descripcionLarga: "Buscamos aliviar dolores y tensiones, mejorar la circulación, reducir el estrés y favorecer la recuperación física o el bienestar general de la persona, adaptando la sesión a objetivos relajantes, deportivos o terapéuticos.",
     emprendedor: "Eduardo Perez",
-    fotoPrincipal: "assets/images/emprendimientos/edu-masajista/principal.jpeg",
+    fotoPrincipal: "assets/images/emprendimientos/edu-masajista/principal.webp",
     galeria: [
-      "assets/images/emprendimientos/edu-masajista/stock-masaje-1.jpeg",
-      "assets/images/emprendimientos/edu-masajista/stock-masaje-2.jpeg"
+      "assets/images/emprendimientos/edu-masajista/stock-masaje-1.webp",
+      "assets/images/emprendimientos/edu-masajista/stock-masaje-2.webp"
     ],
     redes: {
       whatsapp: "",
@@ -98,20 +98,20 @@ export const emprendimientos = [
     destacado: true
   },
   {
-    id: "dgdesing",
-    nombre: "DGDesing",
+    id: "dgdesign",
+    nombre: "DGDesign",
     categoria: "Artesanía",
-    descripcionCorta: "Velas artesanales para decorar y aromatizar tus espacios.",
-    descripcionLarga: "Elaboración de velas decorativas y aromáticas para crear ambientes cálidos y acompañar momentos especiales.",
+    descripcionCorta: "Regalos personalizados, velas aromáticas, objetos de diseño, sublimación y prendas básicas.",
+    descripcionLarga: "Regalos personalizados, velas decorativas y aromáticas, objetos de diseño, sublimación, estampas y prendas básicas pensadas para crear ambientes cálidos y acompañar momentos especiales.",
     emprendedor: "Daiana Godoy",
-    fotoPrincipal: "assets/images/emprendimientos/dgdesing/principal.jpeg",
+    fotoPrincipal: "assets/images/emprendimientos/dgdesing/principal.webp",
     galeria: [
-      "assets/images/emprendimientos/dgdesing/velas-referencia-1.jpg",
-      "assets/images/emprendimientos/dgdesing/velas-referencia-2.jpg"
+      "assets/images/emprendimientos/dgdesing/velas-referencia-1.webp",
+      "assets/images/emprendimientos/dgdesing/velas-referencia-2.webp"
     ],
     redes: {
       whatsapp: "",
-      instagram: "",
+      instagram: "dgdesign.arg",
       email: ""
     },
     destacado: false
@@ -123,10 +123,10 @@ export const emprendimientos = [
     descripcionCorta: "Venta de remeras y prendas variadas para distintos estilos.",
     descripcionLarga: "Venta de indumentaria y remeras de distintos estilos, con prendas variadas para diferentes gustos.",
     emprendedor: "Cecilia Duport",
-    fotoPrincipal: "assets/images/emprendimientos/latiendita/principal.jpeg",
+    fotoPrincipal: "assets/images/emprendimientos/latiendita/principal.webp",
     galeria: [
-      "assets/images/emprendimientos/latiendita/remeras-detalle-1.jpg",
-      "assets/images/emprendimientos/latiendita/remeras-detalle-2.jpg"
+      "assets/images/emprendimientos/latiendita/remeras-detalle-1.webp",
+      "assets/images/emprendimientos/latiendita/remeras-detalle-2.webp"
     ],
     redes: {
       whatsapp: "",
@@ -140,12 +140,12 @@ export const emprendimientos = [
     nombre: "Chimmue",
     categoria: "Artesanía",
     descripcionCorta: "Muñecos coleccionables, llaveros y sonajeros tejidos a mano a crochet con mucho amor ¡y listos para regalar!",
-    descripcionLarga: "En Chimmue, cada creación cobra vida a través del tejido a crochet. Desde personajes de peliculas y llaveros compartidos hasta sonajeros para bebés, cada pieza está hecha a mano con mucho amor, dedicación y atención a cada detalle. Sus diseños combinan ternura y creatividad, y vienen acompañados de un packaging especial, listo para regalar y sorprender en cualquier fecha del año.",
-    emprendedor: "Mia Belén Trezza",
+    descripcionLarga: "En Chimmue, cada creación cobra vida a través del tejido a crochet. Desde personajes de películas y llaveros compartidos hasta sonajeros para bebés, cada pieza está hecha a mano con mucho amor, dedicación y atención a cada detalle. Sus diseños combinan ternura y creatividad, y vienen acompañados de un packaging especial, listo para regalar y sorprender en cualquier fecha del año.",
+    emprendedor: "Mía Belén Trezza",
     fotoPrincipal: "",
     galeria: [],
     redes: {
-      whatsapp: "1138776903",
+      whatsapp: "5491138776903",
       instagram: "",
       email: ""
     },
@@ -158,12 +158,12 @@ export const emprendimientos = [
     descripcionCorta: "Regalos personalizados y detalles decorativos hechos para cada ocasión.",
     descripcionLarga: "MARR-KTENDENCIA crea regalos personalizados y objetos decorativos con diseños coloridos para cumpleaños, fiestas y momentos especiales. Cada pieza se prepara con dedicación para convertir una idea en un recuerdo único.",
     emprendedor: "Romina",
-    fotoPrincipal: "assets/images/emprendimientos/marr-ktendencia/marr-ktendencia.jpg",
+    fotoPrincipal: "assets/images/emprendimientos/marr-ktendencia/marr-ktendencia.webp",
     galeria: [],
     redes: {
       whatsapp: "",
       instagram: "marr_ktendencia",
-      email: ""
+      email: "rominacoss@gmail.com"
     },
     destacado: false
   },
@@ -174,7 +174,7 @@ export const emprendimientos = [
     descripcionCorta: "Muñecos y personajes textiles confeccionados a mano.",
     descripcionLarga: "MEETSMAI diseña y confecciona muñecos textiles inspirados en personajes divertidos. Cada creación combina telas suaves, colores llamativos y detalles hechos a mano, ideal para regalar o coleccionar.",
     emprendedor: "Adriana Samanta Rivera",
-    fotoPrincipal: "assets/images/emprendimientos/meetsmai/meetsmai.jpg",
+    fotoPrincipal: "assets/images/emprendimientos/meetsmai/meetsmai.webp",
     galeria: [],
     redes: {
       whatsapp: "",
@@ -190,7 +190,7 @@ export const emprendimientos = [
     descripcionCorta: "Manicuría y diseños de nail art personalizados.",
     descripcionLarga: "NAILS STYLES ofrece manicuría y diseños de nail art personalizados, desde estilos delicados para todos los días hasta propuestas con brillo y detalles para ocasiones especiales.",
     emprendedor: "Malena Maldonado",
-    fotoPrincipal: "assets/images/emprendimientos/nails-styles/nails-styles.jpg",
+    fotoPrincipal: "assets/images/emprendimientos/nails-styles/nails-styles.webp",
     galeria: [],
     redes: {
       whatsapp: "",
@@ -206,7 +206,7 @@ export const emprendimientos = [
     descripcionCorta: "Diseño y desarrollo de páginas web para marcas y emprendimientos.",
     descripcionLarga: "LQ BRANDING crea páginas web para presentar marcas, servicios y productos en internet. Cada sitio busca transmitir la identidad del proyecto y ofrecer una experiencia clara, atractiva y fácil de navegar.",
     emprendedor: "Leonel Quiroga",
-    fotoPrincipal: "assets/images/emprendimientos/lq-branding/lq-branding.png",
+    fotoPrincipal: "assets/images/emprendimientos/lq-branding/lq-branding.webp",
     galeria: [],
     redes: {
       whatsapp: "5491144641997",
@@ -221,14 +221,14 @@ export const emprendimientos = [
     categoria: "Textil",
     descripcionCorta: "Merchandising de artistas y productos personalizados.",
     descripcionLarga: "SOF SAI Sublimaciones crea merchandising inspirado en artistas y productos personalizados. La propuesta incluye prendas, accesorios y objetos con diseños impresos para acompañar tus gustos o convertir tus ideas en regalos únicos.",
-    emprendedor: "Sofia Sainato",
-    fotoPrincipal: "assets/images/emprendimientos/sof-sai-sublimaciones/sof-sai-sublimaciones-1.jpeg",
+    emprendedor: "Sofía Sainato",
+    fotoPrincipal: "assets/images/emprendimientos/sof-sai-sublimaciones/sof-sai-sublimaciones-1.webp",
     galeria: [
-      "assets/images/emprendimientos/sof-sai-sublimaciones/sof-sai-sublimaciones-2.jpeg",
-      "assets/images/emprendimientos/sof-sai-sublimaciones/sof-sai-sublimaciones-3.jpeg",
-      "assets/images/emprendimientos/sof-sai-sublimaciones/sof-sai-sublimaciones-4.jpeg",
-      "assets/images/emprendimientos/sof-sai-sublimaciones/sof-sai-sublimaciones-5.jpeg",
-      "assets/images/emprendimientos/sof-sai-sublimaciones/sof-sai-sublimaciones-6.jpeg"
+      "assets/images/emprendimientos/sof-sai-sublimaciones/sof-sai-sublimaciones-2.webp",
+      "assets/images/emprendimientos/sof-sai-sublimaciones/sof-sai-sublimaciones-3.webp",
+      "assets/images/emprendimientos/sof-sai-sublimaciones/sof-sai-sublimaciones-4.webp",
+      "assets/images/emprendimientos/sof-sai-sublimaciones/sof-sai-sublimaciones-5.webp",
+      "assets/images/emprendimientos/sof-sai-sublimaciones/sof-sai-sublimaciones-6.webp"
     ],
     redes: {
       whatsapp: "5491165390996",
@@ -241,14 +241,14 @@ export const emprendimientos = [
     id: "daruma",
     nombre: "Daruma",
     categoria: "Diseño",
-    descripcionCorta: "Objetos de diseño y piezas creativas para regalar, decorar y personalizar tus espacios.",
+    descripcionCorta: "Papelería creativa, productos personalizados, estampados y objetos de diseño.",
     descripcionLarga: "Daruma es un proyecto de diseño que crea piezas originales con una mirada creativa y atención en los detalles. Cada propuesta busca sumar identidad y color a los espacios cotidianos, además de ofrecer opciones especiales para regalar.",
     emprendedor: "Laura Zambrino",
-    fotoPrincipal: "assets/images/emprendimientos/daruma/DARUMA.jpeg",
+    fotoPrincipal: "assets/images/emprendimientos/daruma/DARUMA.webp",
     galeria: [],
     redes: {
       whatsapp: "",
-      instagram: "",
+      instagram: "daruma.ideascreativas",
       email: ""
     },
     destacado: false
@@ -259,8 +259,8 @@ export const emprendimientos = [
     categoria: "Textil",
     descripcionCorta: "Ropa para mujeres y niños, combinando tendencias y comodidad.",
     descripcionLarga: "Desde cero ofrece prendas para mujeres y niños, con diseños pensados para acompañar distintas ocasiones y estilos. La propuesta combina tendencias actuales con comodidad para el uso diario.",
-    emprendedor: "Veronica Segovia",
-    fotoPrincipal: "assets/images/emprendimientos/desde-cero/DESDE-CERO.jpg",
+    emprendedor: "Verónica Segovia",
+    fotoPrincipal: "assets/images/emprendimientos/desde-cero/DESDE-CERO.webp",
     galeria: [],
     redes: {
       whatsapp: "5491178171166",
@@ -276,7 +276,7 @@ export const emprendimientos = [
     descripcionCorta: "Equipos, accesorios y soluciones para instalación y mantenimiento de piscinas.",
     descripcionLarga: "Design Pool Pro reúne equipos y accesorios para proyectos de piscinas y brinda soluciones para su instalación y mantenimiento. Su propuesta busca acompañar cada etapa, desde la puesta en marcha hasta el cuidado periódico.",
     emprendedor: "Rosario Laso",
-    fotoPrincipal: "assets/images/emprendimientos/design-pool-pro/DESIGN-POOL-PRO.jpg",
+    fotoPrincipal: "assets/images/emprendimientos/design-pool-pro/DESIGN-POOL-PRO.webp",
     galeria: [],
     redes: {
       whatsapp: "",
@@ -292,7 +292,7 @@ export const emprendimientos = [
     descripcionCorta: "Donitas artesanales decoradas con chocolate, glasé y granas de colores.",
     descripcionLarga: "Donitas elaboradas artesanalmente y decoradas con chocolate, glasé y granas de colores. Una opción dulce para disfrutar y compartir.",
     emprendedor: "Ruddy Rojas Altamirano",
-    fotoPrincipal: "assets/images/emprendimientos/petu-donitas/principal.jpg",
+    fotoPrincipal: "assets/images/emprendimientos/petu-donitas/principal.webp",
     galeria: [],
     redes: {
       whatsapp: "5491150411870",
@@ -308,7 +308,7 @@ export const emprendimientos = [
     descripcionCorta: "Pulseras artesanales con hilos de colores, cuentas y dijes.",
     descripcionLarga: "Pulseras confeccionadas a mano con hilos de colores, cuentas y dijes. Diseños artesanales para llevar o regalar.",
     emprendedor: "Felicitas Servin",
-    fotoPrincipal: "assets/images/emprendimientos/pulseras-jazmin/principal.jpeg",
+    fotoPrincipal: "assets/images/emprendimientos/pulseras-jazmin/principal.webp",
     galeria: [],
     redes: {
       whatsapp: "5491128748953",
@@ -324,7 +324,7 @@ export const emprendimientos = [
     descripcionCorta: "Productos horneados artesanales, preparados para disfrutar y compartir.",
     descripcionLarga: "Preparaciones horneadas artesanales, elaboradas para disfrutar en casa o compartir. En la imagen se presentan panes de miga aireada y dorada.",
     emprendedor: "Carolina Maldonado",
-    fotoPrincipal: "assets/images/emprendimientos/sabores-al-horno/principal.jpg",
+    fotoPrincipal: "assets/images/emprendimientos/sabores-al-horno/principal.webp",
     galeria: [],
     redes: {
       whatsapp: "5491138894803",
@@ -338,13 +338,13 @@ export const emprendimientos = [
     nombre: "SHERPA.SERIGRAFIA",
     categoria: "Textil",
     descripcionCorta: "Indumentaria personalizada mediante serigrafía, con remeras y gorras estampadas.",
-    descripcionLarga: "Prendas personalizadas mediante serigrafía, como remeras y gorras estampadas, según los productos que aparecen en la imagen.",
+    descripcionLarga: "Serigrafía textil y estampados personalizados en prendas y accesorios como remeras y gorras, adaptados a cada proyecto.",
     emprendedor: "Marcos César Rafael Casanave",
-    fotoPrincipal: "assets/images/emprendimientos/sherpa-serigrafia/principal.jpg",
+    fotoPrincipal: "assets/images/emprendimientos/sherpa-serigrafia/principal.webp",
     galeria: [],
     redes: {
       whatsapp: "",
-      instagram: "",
+      instagram: "sherpa.serigrafia",
       email: ""
     },
     destacado: false
@@ -356,59 +356,59 @@ export const emprendimientos = [
     descripcionCorta: "Souvenirs, cuadros y regalos personalizados para eventos y fechas especiales.",
     descripcionLarga: "Souvenirs, cuadros y regalos personalizados para eventos y fechas especiales.",
     emprendedor: "Gimena Visciglio",
-    fotoPrincipal: "assets/images/emprendimientos/tinta-paper/principal.jpg",
+    fotoPrincipal: "assets/images/emprendimientos/tinta-paper/principal.webp",
     galeria: [],
     redes: {
       whatsapp: "",
-      instagram: "arcoiris.decokids",
+      instagram: "tinta.paper",
       email: ""
     },
     destacado: false
   },
   {
-    id: "floreria-margatira-ok",
-    nombre: "floreria margarita",
+    id: "floreria-margarita",
+    nombre: "Florería Margarita",
     categoria: "Artesanía",
-    descripcionCorta: "Venta de flores, plantas, macetas, floreros, arreglos para eventos y jardineria.",
-    descripcionLarga: "Venta de flores, plantas, macetas, floreros, arreglos para eventos y jardineria.",
+    descripcionCorta: "Venta de flores, plantas, macetas, floreros, arreglos para eventos y jardinería.",
+    descripcionLarga: "Venta de flores frescas, plantas, macetas, floreros, arreglos personalizados para eventos y artículos de jardinería.",
     emprendedor: "Cecilia Vega",
-    fotoPrincipal: "assets/images/emprendimientos/floreria-margatira-ok/principal.jpg",
+    fotoPrincipal: "assets/images/emprendimientos/floreria-margarita/principal.webp",
     galeria: [],
     redes: {
       whatsapp: "",
-      instagram: "",
+      instagram: "floreriamargarita_ok",
       email: ""
     },
     destacado: false
   },
   {
     id: "loreley-vintage",
-    nombre: "loreley vintage",
+    nombre: "Loreley Vintage",
     categoria: "Artesanía",
-    descripcionCorta: "Tocados artesanales y personalizados para eventos y ocaciones especiales.",
-    descripcionLarga: "Tocados artesanales y personalizados para eventos y ocaciones especiales.",
+    descripcionCorta: "Tocados artesanales y personalizados para eventos y ocasiones especiales.",
+    descripcionLarga: "Tocados artesanales y personalizados hechos a mano en diferentes estilos y temáticas para desfiles, casamientos, festividades y ocasiones especiales.",
     emprendedor: "Lorena Faraone",
-    fotoPrincipal: "",
+    fotoPrincipal: "assets/images/emprendimientos/loreley-vintage/principal.webp",
     galeria: [],
     redes: {
       whatsapp: "",
-      instagram: "",
+      instagram: "loreley_vintage",
       email: ""
     },
     destacado: false
   },
   {
-    id: "look.deportes",
-    nombre: "look deportes",
+    id: "look-deportes",
+    nombre: "Look Deportes",
     categoria: "Textil",
-    descripcionCorta: "indumentaria deportiva para mujeres y hombres.",
-    descripcionLarga: "indumentaria deportiva para mujeres y hombres.",
+    descripcionCorta: "Indumentaria deportiva para mujeres y hombres.",
+    descripcionLarga: "Venta de indumentaria deportiva cómoda y versátil para mujeres y hombres, ideal para entrenamiento y uso diario.",
     emprendedor: "Gabriela Bianco",
-    fotoPrincipal: "",
+    fotoPrincipal: "assets/images/emprendimientos/look-deportes/principal.webp",
     galeria: [],
     redes: {
       whatsapp: "",
-      instagram: "",
+      instagram: "look.deportes",
       email: ""
     },
     destacado: false
@@ -417,9 +417,9 @@ export const emprendimientos = [
     id: "alquimia-custom",
     nombre: "Alquimia Custom",
     categoria: "Diseño",
-    descripcionCorta: "Etiquetas, Sellos, Exhibidores, Placas QR y Productos personalizados",
-    descripcionLarga: "Etiquetas, Sellos, Exhibidores, Placas QR y Productos personalizados",
-    emprendedor: "Andrea Caserez",
+    descripcionCorta: "Etiquetas, sellos, exhibidores, placas QR y productos personalizados.",
+    descripcionLarga: "Diseño y elaboración de etiquetas, sellos, exhibidores, placas QR y productos personalizados para potenciar la imagen de cada marca o emprendimiento.",
+    emprendedor: "Andrea Verónica Caserez",
     fotoPrincipal: "",
     galeria: [],
     redes: {
@@ -433,9 +433,9 @@ export const emprendimientos = [
     id: "noviximo",
     nombre: "Noviximo",
     categoria: "Textil",
-    descripcionCorta: "Estampados personalizados con diseño de Malvinas, Ferrocarriles y Automovilismo",
-    descripcionLarga: "Estampados personalizados con diseño de Malvinas, Ferrocarriles y Automovilismo",
-    emprendedor: "Roxana Reyna",
+    descripcionCorta: "Estampados personalizados con diseños de Malvinas, ferrocarriles y automovilismo.",
+    descripcionLarga: "Diseños personalizados en sublimación y DTF (merchandising) con temáticas de Malvinas, ferroaficionados y automovilismo.",
+    emprendedor: "Rosana Reyna",
     fotoPrincipal: "",
     galeria: [],
     redes: {
@@ -444,5 +444,5 @@ export const emprendimientos = [
       email: ""
     },
     destacado: false
-  },
+  }
 ];

@@ -3,15 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="PRENDER - Plataforma del Centro de Formación Profesional N° 408 para potenciar, visibilizar y conectar emprendimientos de estudiantes y egresados.">
-  <title>PRENDER | Comunidad de Emprendedores - CFP408</title>
+  <meta name="description" content="PRENDÉ - Plataforma del Centro de Formación Profesional N° 408 para potenciar, visibilizar y conectar emprendimientos de estudiantes y egresados.">
+  <meta name="theme-color" content="#734c7c">
+  <meta property="og:title" content="PRENDÉ | Comunidad de Emprendedores - CFP 408">
+  <meta property="og:description" content="Descubrí y apoyá los proyectos, productos artesanales y servicios profesionales impulsados por egresados y estudiantes del CFP N° 408.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:image" content="assets/brand/logo-CFPPNG.png">
+  <title>PRENDÉ | Comunidad de Emprendedores - CFP 408</title>
+  <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Hoja de Estilos Principal (Integra todos los módulos) -->
-  <link rel="stylesheet" href="css/styles.css">
+  <!-- Hojas de Estilos (Carga paralela en orden de cascada) -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components/header.css">
+  <link rel="stylesheet" href="css/components/hero.css">
+  <link rel="stylesheet" href="css/components/sobre-nosotros.css">
+  <link rel="stylesheet" href="css/components/catalogo.css">
+  <link rel="stylesheet" href="css/components/testimonios.css">
+  <link rel="stylesheet" href="css/components/cfp.css">
+  <link rel="stylesheet" href="css/components/modal-detalle.css">
+  <link rel="stylesheet" href="css/components/sumate.css">
+  <link rel="stylesheet" href="css/components/footer.css">
 </head>
 <body>
 
@@ -92,11 +109,11 @@
 
           <div class="hero__stats">
             <div class="hero__stat-item">
-              <span class="hero__stat-number" id="stat-emprendimientos">+20</span>
+              <span class="hero__stat-number" id="stat-emprendimientos">+26</span>
               <span class="hero__stat-label">Emprendimientos</span>
             </div>
             <div class="hero__stat-item">
-              <span class="hero__stat-number" id="stat-rubros">9</span>
+              <span class="hero__stat-number" id="stat-rubros">5</span>
               <span class="hero__stat-label">Rubros Profesionales</span>
             </div>
             <div class="hero__stat-item">
@@ -203,7 +220,7 @@
           </div>
 
           <!-- Los botones de filtro se inyectan dinámicamente desde js/modules/catalogo.js -->
-          <div class="catalogo__filters" id="catalogo-filters" role="tablist" aria-label="Filtrar por rubro"></div>
+          <div class="catalogo__filters" id="catalogo-filters" role="group" aria-label="Filtrar por rubro"></div>
         </div>
 
         <!-- Grilla de Tarjetas (Renderizadas dinámicamente con JS desde js/data/emprendimientos.js) -->
@@ -222,7 +239,7 @@
     <section class="section testimonios" id="testimonios">
       <div class="container">
         <header class="section-header">
-          <span class="section-tag">Experiencias PRENDER</span>
+          <span class="section-tag">Experiencias PRENDÉ</span>
           <h2 class="section-title">Historias que inspiran</h2>
           <p class="section-subtitle">
             Conocé cómo distintos emprendedores hacen crecer sus proyectos y aprovechan la plataforma.
@@ -240,7 +257,7 @@
             <div class="testimonios__track" id="testimonios-track">
               <article class="testimonios__card" role="group" aria-roledescription="diapositiva" aria-label="Testimonio 1 de 6">
                 <blockquote class="testimonios__quote">
-                  <p>“Empezar con mi proyecto fue un desafío. En PRENDER pude contar qué hago y acercar mis productos a personas que todavía no me conocían.”</p>
+                  <p>“Empezar con mi proyecto fue un desafío. En PRENDÉ pude contar qué hago y acercar mis productos a personas que todavía no me conocían.”</p>
                 </blockquote>
                 <footer class="testimonios__author">
                   <span class="testimonios__logo" aria-hidden="true">RS</span>
@@ -266,7 +283,7 @@
 
               <article class="testimonios__card" role="group" aria-roledescription="diapositiva" aria-label="Testimonio 3 de 6">
                 <blockquote class="testimonios__quote">
-                  <p>“A través de PRENDER pude mostrar mis productos y explicar cómo trabajo. Me resultó una forma sencilla de darle más visibilidad a mi emprendimiento.”</p>
+                  <p>“A través de PRENDÉ pude mostrar mis productos y explicar cómo trabajo. Me resultó una forma sencilla de darle más visibilidad a mi emprendimiento.”</p>
                 </blockquote>
                 <footer class="testimonios__author">
                   <span class="testimonios__logo" aria-hidden="true">DN</span>
@@ -279,7 +296,7 @@
 
               <article class="testimonios__card" role="group" aria-roledescription="diapositiva" aria-label="Testimonio 4 de 6">
                 <blockquote class="testimonios__quote">
-                  <p>“Con mi emprendimiento aprendí a resolver cada etapa con paciencia. Tener un espacio en PRENDER me permite presentar el proyecto de manera clara.”</p>
+                  <p>“Con mi emprendimiento aprendí a resolver cada etapa con paciencia. Tener un espacio en PRENDÉ me permite presentar el proyecto de manera clara.”</p>
                 </blockquote>
                 <footer class="testimonios__author">
                   <span class="testimonios__logo" aria-hidden="true">LN</span>
@@ -292,7 +309,7 @@
 
               <article class="testimonios__card" role="group" aria-roledescription="diapositiva" aria-label="Testimonio 5 de 6">
                 <blockquote class="testimonios__quote">
-                  <p>“Mi proyecto nació de algo que disfruto hacer. PRENDER me dio un lugar para compartir esa historia junto con los productos que preparo.”</p>
+                  <p>“Mi proyecto nació de algo que disfruto hacer. PRENDÉ me dio un lugar para compartir esa historia junto con los productos que preparo.”</p>
                 </blockquote>
                 <footer class="testimonios__author">
                   <span class="testimonios__logo" aria-hidden="true">PH</span>
@@ -305,7 +322,7 @@
 
               <article class="testimonios__card" role="group" aria-roledescription="diapositiva" aria-label="Testimonio 6 de 6">
                 <blockquote class="testimonios__quote">
-                  <p>“Cada encargo me enseña algo nuevo. En PRENDER puedo explicar el valor del trabajo artesanal y facilitar que más personas conozcan mi emprendimiento.”</p>
+                  <p>“Cada encargo me enseña algo nuevo. En PRENDÉ puedo explicar el valor del trabajo artesanal y facilitar que más personas conozcan mi emprendimiento.”</p>
                 </blockquote>
                 <footer class="testimonios__author">
                   <span class="testimonios__logo" aria-hidden="true">MV</span>
@@ -373,10 +390,10 @@
             <figure class="cfp__photo">
               <img
                 class="cfp__photo-image"
-                src="assets/brand/Edificio.jpg"
+                src="assets/brand/edificio.webp"
                 alt="Fachada del edificio del Centro de Formación Profesional N.º 408"
-                width="3000"
-                height="2000"
+                width="1200"
+                height="800"
                 loading="lazy"
               >
             </figure>
@@ -435,7 +452,7 @@
             <span class="section-tag">Convocatoria Abierta</span>
             <h2 class="sumate__intro-title">¿Estudiaste en el CFP408 y tenés un emprendimiento?</h2>
             <p class="sumate__intro-text">
-              Completá el formulario para sumar tu proyecto al catálogo oficial de PRENDER y coordinar la sesión con el curso de fotografía.
+              Completá el formulario para sumar tu proyecto al catálogo oficial de PRENDÉ y coordinar la sesión con el curso de fotografía.
             </p>
           </div>
 
@@ -501,15 +518,10 @@
                     <select id="form-categoria" name="categoria" class="form__select" required>
                       <option value="">Seleccioná el rubro...</option>
                       <option value="Diseño">Diseño</option>
-                      <option value="Gastronomía">Gastronomía</option>
+                      <option value="Textil">Textil</option>
                       <option value="Artesanía">Artesanía</option>
                       <option value="Servicios">Servicios</option>
-                      <option value="Carpintería">Carpintería</option>
-                      <option value="Textil">Textil</option>
-                      <option value="Electricidad">Electricidad</option>
-                      <option value="Informática">Informática</option>
-                      <option value="Herrería">Herrería</option>
-                      <option value="Jardinería">Jardinería</option>
+                      <option value="Gastronomía">Gastronomía</option>
                       <option value="Otro">Otro</option>
                     </select>
                   </div>
@@ -558,7 +570,7 @@
                 </div>
 
                 <button type="submit" class="btn btn--primary form__submit-btn">
-                  Enviar Postulación a PRENDER
+                  Enviar Postulación a PRENDÉ
                 </button>
               </form>
             </div>
@@ -698,20 +710,17 @@
         <div class="footer__col">
           <h3 class="footer__col-title">Institucional</h3>
           <ul class="footer__links">
-            <li><a href="https://cfp408.edu.ar" target="_blank" rel="noopener noreferrer" class="footer__link">Sitio Web CFP408</a></li>
+            <li><a href="https://cfp408lomas.vercel.app" target="_blank" rel="noopener noreferrer" class="footer__link">Sitio Web CFP408</a></li>
             <li><a href="#cfp-408" class="footer__link">Cursos y Talleres</a></li>
             <li><a href="#sumate" class="footer__link">Bolsa de Trabajo</a></li>
           </ul>
 
           <h4 class="footer__col-title footer__social-title">Redes sociales</h4>
           <div class="footer__socials">
-            <!-- Enlace provisorio de Facebook: reemplazar por la URL oficial si corresponde. -->
             <a
-              href="https://www.facebook.com/"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#hero"
               class="footer__social-link"
-              aria-label="Facebook del CFP 408 (enlace de prueba)"
+              aria-label="Facebook del CFP 408"
             >
               <svg class="footer__social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
                 <path fill="currentColor" d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.6 1.6-1.6h1.7V3.8c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5V10H7v3h2.8v8z"></path>
@@ -737,7 +746,7 @@
 
       <!-- Barra Inferior -->
       <div class="footer__bottom">
-        <p>© <span id="current-year"></span> PRENDÉ - Desarrollado por el curso de Diseño Web de <a href="https://cfp408.edu.ar" target="_blank" rel="noopener noreferrer" class="footer__cfp-link">CFP408</a>.</p>
+        <p>© <span id="current-year"></span> PRENDÉ - Desarrollado por el curso de Diseño Web de <a href="https://cfp408lomas.vercel.app" target="_blank" rel="noopener noreferrer" class="footer__cfp-link">CFP408</a>.</p>
         <p>Todos los derechos reservados. Proyecto educativo y productivo.</p>
       </div>
 

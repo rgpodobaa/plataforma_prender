@@ -115,22 +115,35 @@
   padding-bottom: var(--spacing-xs);
 }
 
-.modal__thumb {
-  flex: 0 0 70px;
-  min-width: 70px;
-  height: 70px;
-  border-radius: var(--radius-sm);
-  object-fit: cover;
-  cursor: pointer;
-  border: 2px solid transparent;
-  transition: var(--transition-fast);
-  opacity: 0.7;
+.modal__thumbs[hidden] {
+  display: none;
 }
 
-.modal__thumb:hover,
-.modal__thumb--active {
+.modal__thumb-btn {
+  flex: 0 0 70px;
+  width: 70px;
+  min-width: 70px;
+  height: 70px;
+  padding: 0;
+  border-radius: var(--radius-sm);
+  border: 2px solid transparent;
+  overflow: hidden;
+  background-color: var(--color-surface);
+  transition: var(--transition-fast);
+  opacity: 0.72;
+}
+
+.modal__thumb-btn:hover,
+.modal__thumb-btn--active {
   border-color: var(--color-primary);
   opacity: 1;
+}
+
+.modal__thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
 }
 
 /* Información del emprendimiento */
@@ -196,12 +209,12 @@
 }
 
 .modal__btn-whatsapp {
-  background-color: #25d366;
+  background-color: #15803d;
   color: #ffffff;
 }
 
 .modal__btn-whatsapp:hover {
-  background-color: #1eb857;
+  background-color: #166534;
 }
 
 .modal__btn-instagram {
