@@ -133,6 +133,16 @@
   transform: scale(1.04);
 }
 
+.catalogo__card[data-id="kevin-envoltorios-stickers"] .catalogo__card-header {
+  background-color: #ffffff;
+}
+
+.catalogo__card[data-id="kevin-envoltorios-stickers"] .catalogo__card-img,
+.catalogo__card[data-id="kevin-envoltorios-stickers"]:hover .catalogo__card-img {
+  object-fit: contain;
+  transform: none;
+}
+
 .catalogo__card-category {
   position: absolute;
   top: var(--spacing-sm);

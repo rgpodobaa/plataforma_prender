@@ -444,5 +444,26 @@ export const emprendimientos = [
       email: ""
     },
     destacado: false
+  },
+  {
+    id: "kevin-envoltorios-stickers",
+    nombre: "Kevin Envoltorios & Stickers",
+    categoria: "Diseño",
+    descripcionCorta: "Todo personalizado para tus eventos: Cumpleaños infantiles, 15 Años, 18, 50, Boda, Bautismo, Comunion y Baby Shower.",
+    descripcionLarga: "Stickers, Envoltorios, Bolsitas, Milkbox, Piñatas, Toppers para tortas, Tripticos con fotos, Tarjetas de presentacion, Tarjetas para souvenir y centro de mesa, Pergaminos, Calendarios e Invitaciones. ¡Todo con el diseño y la tematica que eligas! .",
+    emprendedor: "Kevin Rafael Zubieta Ortiz",
+    fotoPrincipal: "assets/images/emprendimientos/kevin-E&S/logo nuevo.png",
+    galeria: [
+      "assets/images/emprendimientos/kevin-E&S/Kevin-stickers.jpg",
+      "assets/images/emprendimientos/kevin-E&S/Kevin-stickers2.jpg",
+      "assets/images/emprendimientos/kevin-E&S/Kevin-stickers3.jpg",
+      "assets/images/emprendimientos/kevin-E&S/Kevin-stickers4.jpg"
+    ],
+    redes: {
+      whatsapp: "1156247154",
+      instagram: "kevinenvoltoriosystickers",
+      email: ""
+    },
+    destacado: false
   }
 ];
