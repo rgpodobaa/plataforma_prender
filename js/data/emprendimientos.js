@@ -233,7 +233,8 @@ export const emprendimientos = [
       "assets/images/emprendimientos/sof-sai-sublimaciones/sof-sai-sublimaciones-3.webp",
       "assets/images/emprendimientos/sof-sai-sublimaciones/sof-sai-sublimaciones-4.webp",
       "assets/images/emprendimientos/sof-sai-sublimaciones/sof-sai-sublimaciones-5.webp",
-      "assets/images/emprendimientos/sof-sai-sublimaciones/sof-sai-sublimaciones-6.webp"
+      "assets/images/emprendimientos/sof-sai-sublimaciones/sof-sai-sublimaciones-6.webp",
+      "assets/images/emprendimientos/sof-sai-sublimaciones/sof-sai-sublimaciones-7.webp"
     ],
     redes: {
       whatsapp: "5491165390996",
@@ -425,7 +426,7 @@ export const emprendimientos = [
     descripcionCorta: "Etiquetas, sellos, exhibidores, placas QR y productos personalizados.",
     descripcionLarga: "Diseño y elaboración de etiquetas, sellos, exhibidores, placas QR y productos personalizados para potenciar la imagen de cada marca o emprendimiento.",
     emprendedor: "Andrea Verónica Caserez",
-    fotoPrincipal: "",
+    fotoPrincipal: "assets/images/emprendimientos/alquimia-custom/principal.webp",
     galeria: [],
     redes: {
       whatsapp: "",
@@ -441,7 +442,7 @@ export const emprendimientos = [
     descripcionCorta: "Estampados personalizados con diseños de Malvinas, ferrocarriles y automovilismo.",
     descripcionLarga: "Diseños personalizados en sublimación y DTF (merchandising) con temáticas de Malvinas, ferroaficionados y automovilismo.",
     emprendedor: "Rosana Reyna",
-    fotoPrincipal: "",
+    fotoPrincipal: "assets/images/emprendimientos/noviximo/principal.webp",
     galeria: [],
     redes: {
       whatsapp: "",
@@ -452,20 +453,21 @@ export const emprendimientos = [
   },
   {
     id: "kevin-envoltorios-stickers",
-    nombre: "Kevin Envoltorios & Stickers",
+    nombre: "KEVIN E&S",
     categoria: "Diseño",
     descripcionCorta: "Todo personalizado para tus eventos: Cumpleaños infantiles, 15 Años, 18, 50, Boda, Bautismo, Comunion y Baby Shower.",
     descripcionLarga: "Stickers, Envoltorios, Bolsitas, Milkbox, Piñatas, Toppers para tortas, Tripticos con fotos, Tarjetas de presentacion, Tarjetas para souvenir y centro de mesa, Pergaminos, Calendarios e Invitaciones. ¡Todo con el diseño y la tematica que eligas! .",
     emprendedor: "Kevin Rafael Zubieta Ortiz",
-    fotoPrincipal: "assets/images/emprendimientos/kevin-E&S/logo nuevo.png",
+    fotoPrincipal: "assets/images/emprendimientos/kevin-E&S/logo-nuevo.webp",
     galeria: [
-      "assets/images/emprendimientos/kevin-E&S/Kevin-stickers.jpg",
-      "assets/images/emprendimientos/kevin-E&S/Kevin-stickers2.jpg",
-      "assets/images/emprendimientos/kevin-E&S/Kevin-stickers3.jpg",
-      "assets/images/emprendimientos/kevin-E&S/Kevin-stickers4.jpg"
+      "assets/images/emprendimientos/kevin-E&S/kevin-stickers-1.webp",
+      "assets/images/emprendimientos/kevin-E&S/kevin-stickers-2.webp",
+      "assets/images/emprendimientos/kevin-E&S/kevin-stickers-3.webp",
+      "assets/images/emprendimientos/kevin-E&S/kevin-stickers-4.webp",
+      "assets/images/emprendimientos/kevin-E&S/kevin-stickers-5.webp"
     ],
     redes: {
-      whatsapp: "1156247154",
+      whatsapp: "5491156247154",
       instagram: "kevinenvoltoriosystickers",
       email: ""
     },
