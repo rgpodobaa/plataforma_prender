@@ -69,12 +69,17 @@
   transition: var(--transition-fast);
 }
 
-.catalogo__filter-btn:hover {
-  border-color: var(--color-primary);
-  color: var(--color-primary);
+@media (hover: hover) {
+  .catalogo__filter-btn:not(.catalogo__filter-btn--active):hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+    background-color: var(--color-primary-light);
+  }
 }
 
-.catalogo__filter-btn--active {
+.catalogo__filter-btn--active,
+.catalogo__filter-btn--active:hover,
+.catalogo__filter-btn--active:focus-visible {
   background-color: var(--color-primary);
   color: #ffffff;
   border-color: var(--color-primary);

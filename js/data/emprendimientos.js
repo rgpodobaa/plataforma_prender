@@ -467,7 +467,7 @@ export const emprendimientos = [
       "assets/images/emprendimientos/kevin-E&S/kevin-stickers-5.webp"
     ],
     redes: {
-      whatsapp: "5491156247154",
+      whatsapp: "5491172927941",
       instagram: "kevinenvoltoriosystickers",
       email: ""
     },
